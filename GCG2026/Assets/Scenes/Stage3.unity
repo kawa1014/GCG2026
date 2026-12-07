@@ -933,6 +933,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock
@@ -13025,6 +13033,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (7)
@@ -22501,6 +22517,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (5)
@@ -33260,6 +33284,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (6)
@@ -44143,6 +44175,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (14)
@@ -46487,6 +46527,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (9)
@@ -51932,6 +51980,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (3)
@@ -70656,11 +70712,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8666664821415002975, guid: 78fbec2c47b77034c9310da282cd1294, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.0000001
+      value: 3.266
       objectReference: {fileID: 0}
     - target: {fileID: 8666664821415002975, guid: 78fbec2c47b77034c9310da282cd1294, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -77.68
+      value: -84.713
       objectReference: {fileID: 0}
     - target: {fileID: 8666664821415002975, guid: 78fbec2c47b77034c9310da282cd1294, type: 3}
       propertyPath: m_LocalRotation.w
@@ -97630,6 +97686,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (10)
@@ -113057,7 +113121,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1410197288486721855, guid: 0bc0feb4de54bab47b84fac2a0124686, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -100.42
+      value: -97.02
       objectReference: {fileID: 0}
     - target: {fileID: 1410197288486721855, guid: 0bc0feb4de54bab47b84fac2a0124686, type: 3}
       propertyPath: m_LocalRotation.w
@@ -145044,6 +145108,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (1)
@@ -164737,6 +164809,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (13)
@@ -184172,6 +184252,118 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 10, y: 0.19999999, z: 10}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1264521435
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1264521439}
+  - component: {fileID: 1264521438}
+  - component: {fileID: 1264521437}
+  - component: {fileID: 1264521436}
+  m_Layer: 0
+  m_Name: Cube
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &1264521436
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264521435}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1264521437
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264521435}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1264521438
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264521435}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &1264521439
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1264521435}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 104.84949, y: 3.6442, z: -101.13}
+  m_LocalScale: {x: 10.718, y: 20.829, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1265429279
 GameObject:
   m_ObjectHideFlags: 0
@@ -195153,11 +195345,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 779810313696545048, guid: 5af7402a5c00e5443ac04bc6c6456c08, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.9999994
+      value: 2.2
       objectReference: {fileID: 0}
     - target: {fileID: 779810313696545048, guid: 5af7402a5c00e5443ac04bc6c6456c08, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -94.92
+      value: -92.75
       objectReference: {fileID: 0}
     - target: {fileID: 779810313696545048, guid: 5af7402a5c00e5443ac04bc6c6456c08, type: 3}
       propertyPath: m_LocalRotation.w
@@ -197339,6 +197531,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (2)
@@ -198460,6 +198660,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (11)
@@ -219254,6 +219462,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock
@@ -241257,6 +241473,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock
@@ -254886,6 +255110,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (8)
@@ -268709,6 +268941,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (4)
@@ -269280,9 +269520,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37a9661be68fd894a9e3bb294f39add7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  TimeLimit: 180
+  TimeLimit: 360
   MaxFear: 100
-  FearIncreaseRate: 0.7
+  FearIncreaseRate: 1
   FearRecoveryRate: 2
   TimeText: {fileID: 0}
   FearVignetteGroup: {fileID: 0}
@@ -285042,6 +285282,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock
@@ -292294,6 +292542,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: startHourAngle
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3793104728713089614, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
+      propertyPath: minuteRotations
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7232171496914751938, guid: f6648f2d686fca040a85512fb0bb86bb, type: 3}
       propertyPath: m_Name
       value: PREHABoldclock (12)
@@ -320828,3 +321084,4 @@ SceneRoots:
   - {fileID: 1424066376}
   - {fileID: 805147625}
   - {fileID: 1735332958}
+  - {fileID: 1264521439}
